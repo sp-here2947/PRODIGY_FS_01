@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #f5f2ea;
+    color: #242923;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Playfair Display", Georgia, Cambria, serif;
+  }
+}
+
+/* Refined custom checkbox matching VELORA palette */
+.velora-checkbox {
+  appearance: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  border: 1.5px solid #b8b0a0;
+  border-radius: 0.25rem;
+  background-color: #faf8f3;
+  display: inline-grid;
+  place-content: center;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.velora-checkbox:checked {
+  background-color: #315747;
+  border-color: #315747;
+}
+
+.velora-checkbox:checked::before {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+  background-color: #f5f2ea;
+}
+
+.velora-checkbox:focus-visible {
+  outline: 2px solid #315747;
+  outline-offset: 2px;
+}
